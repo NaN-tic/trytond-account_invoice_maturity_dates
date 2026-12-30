@@ -84,3 +84,19 @@ msgstr "Modificar venciments"
 msgctxt "view:account.invoice:"
 msgid "Post"
 msgstr "Comptabilitza"
+
+msgctxt "field:account.invoice.maturity_date,invoice:"
+msgid "Invoice"
+msgstr "Factura"
+
+msgctxt "field:account.invoice.modify_maturities.start,invoice:"
+msgid "Invoice"
+msgstr "Factura"
+
+msgctxt "field:account.invoice.modify_maturities.start,invoices:"
+msgid "Invoices"
+msgstr "Factures"
+
+msgctxt "field:account.invoice.modify_maturities.start,maturities:"
+msgid "Maturities"
+msgstr "Venciments"
